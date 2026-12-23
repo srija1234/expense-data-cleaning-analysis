@@ -1,0 +1,32 @@
+Date,Description,Category,Amount,Payment_Method
+2026-01-02,Groceries,Food,1250.0,Cash
+2026-01-03,Bus pass,Transport,450.0,UPI
+2026-01-04,Electricity bill,Utilities,1800.0,UPI
+2026-01-05,Notebook,Education,120.0,Card
+2026-01-06,Lunch,Food,220.0,Cash
+2026-01-07,Petrol,Transport,900.0,Card
+2026-01-08,Internet bill,Utilities,799.0,UPI
+2026-01-09,Course material,Education,650.0,UPI
+2026-01-10,Medicine,Healthcare,340.0,Cash
+2026-01-11,Vegetables,Food,380.0,UPI
+2026-01-12,Auto fare,Transport,160.0,Cash
+2026-01-13,Water bill,Utilities,350.0,UPI
+2026-01-14,Snacks,Food,95.0,Cash
+2026-01-15,Clinic visit,Healthcare,500.0,Card
+2026-01-16,Pen set,Education,85.0,Card
+2026-01-17,Monthly groceries,Food,2100.0,UPI
+2026-01-18,Metro card,Transport,300.0,UPI
+2026-01-19,Mobile recharge,Utilities,299.0,UPI
+2026-01-20,Stationery,Education,240.0,Cash
+2026-01-21,Household items,Home,750.0,Card
+2026-01-22,Milk and bread,Food,180.0,Cash
+2026-01-23,Taxi,Transport,420.0,UPI
+2026-01-24,Gas refill,Utilities,1100.0,UPI
+2026-01-25,First aid,Healthcare,260.0,Cash
+2026-01-26,Book,Education,399.0,Card
+2026-01-27,Home supplies,Home,540.0,UPI
+2026-01-28,Vegetables,Food,310.0,UPI
+2026-01-29,Bus fare,Transport,60.0,Cash
+2026-01-30,Streaming subscription,Entertainment,199.0,Card
+2026-01-31,Water bottle,Home,150.0,Cash
+2026-02-03,Tea,Food,40.0,Cash

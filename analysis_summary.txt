@@ -1,0 +1,23 @@
+EXPENSE DATA CLEANING AND EXPLORATORY DATA ANALYSIS
+=======================================================
+Rows in original dataset: 34
+Exact duplicate rows removed: 1
+Rows removed for missing date/category/amount: 1
+Rows removed for zero or negative amounts: 1
+Rows in cleaned dataset: 31
+
+Total spending: INR 15446.00
+Average expense: INR 498.26
+Highest spending category: Food (INR 4575.00)
+
+Category totals:
+     Category  Amount
+         Food  4575.0
+    Utilities  4348.0
+    Transport  2290.0
+    Education  1494.0
+         Home  1440.0
+   Healthcare  1100.0
+Entertainment   199.0
+
+Output files saved in the outputs folder.
